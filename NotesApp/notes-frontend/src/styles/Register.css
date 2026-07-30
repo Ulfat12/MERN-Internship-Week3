@@ -1,0 +1,179 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+
+}
+
+
+.register-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+
+    position:relative;
+
+    padding-bottom:70px;
+
+}
+
+
+
+.register-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    text-align:center;
+
+    animation:fadeIn .4s ease;
+
+}
+
+
+
+.register-card h1{
+
+    color:#0f766e;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.register-card p{
+
+    color:#555;
+
+    margin-bottom:12px;
+
+}
+
+
+
+.register-card input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+
+
+.register-card button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#0f766e;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-bottom:12px;
+
+}
+
+
+
+.register-card button:hover{
+
+    background:#115e59;
+
+}
+
+
+
+.register-card a{
+
+    color:#0f766e;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+/* Password field */
+
+.password-container{
+
+    position:relative;
+
+    width:100%;
+
+    margin-bottom:12px;
+
+}
+
+
+
+.password-container input{
+
+    width:100%;
+
+    margin-bottom:0;
+
+    padding-right:45px;
+
+}
+
+
+
+.toggle-password{
+
+    position:absolute;
+
+    right:15px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    user-select:none;
+
+}

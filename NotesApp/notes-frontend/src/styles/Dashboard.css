@@ -1,0 +1,373 @@
+/* ===========================
+   Dashboard
+=========================== */
+
+.dashboard{
+
+    min-height:100vh;
+
+    background:#F8FAFC;
+
+    padding:40px;
+
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.dashboard-header h1{
+
+    color:#1E293B;
+
+    font-size:36px;
+
+    margin-bottom:8px;
+
+}
+
+.dashboard-subtitle{
+
+    color:#64748B;
+
+    font-size:16px;
+
+}
+
+.note-count{
+
+    margin-top:12px;
+
+    color:#4338CA;
+
+    font-weight:600;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   Search
+=========================== */
+
+.search-box{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    margin-bottom:30px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.search-box:focus{
+
+    outline:none;
+
+    box-shadow:0 0 0 3px rgba(67,56,202,.18);
+
+}
+
+/* ===========================
+   Add Button
+=========================== */
+
+.add-btn{
+
+    background:#4338CA;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.add-btn:hover{
+
+    background:#312E81;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   Notes Grid
+=========================== */
+
+.notes-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+
+    gap:25px;
+
+}
+
+/* ===========================
+   Note Card
+=========================== */
+
+.note-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:24px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.note-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+}
+
+.note-card h3{
+
+    color:#1E293B;
+
+    margin-bottom:15px;
+
+}
+
+.note-content{
+
+    color:#475569;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+
+    min-height:80px;
+
+    word-break:break-word;
+
+}
+
+/* ===========================
+   Date Section
+=========================== */
+
+.note-time{
+
+    margin-bottom:18px;
+
+}
+
+.note-time p{
+
+    color:#334155;
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+}
+
+.note-time small{
+
+    color:#64748B;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.card-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.edit-btn{
+
+    flex:1;
+
+    background:#10B981;
+
+    color:white;
+
+    border:none;
+
+    padding:11px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.edit-btn:hover{
+
+    background:#059669;
+
+}
+
+.delete-btn{
+
+    flex:1;
+
+    background:#EF4444;
+
+    color:white;
+
+    border:none;
+
+    padding:11px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.delete-btn:hover{
+
+    background:#DC2626;
+
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty{
+
+    width:100%;
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    background:white;
+
+    padding:70px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.empty h2{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.empty h3{
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+}
+
+.empty p{
+
+    color:#64748B;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .dashboard{
+
+        padding:20px;
+
+    }
+
+    .dashboard-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .dashboard-header h1{
+
+        font-size:28px;
+
+    }
+
+    .add-btn{
+
+        width:100%;
+
+    }
+
+    .card-buttons{
+
+        flex-direction:column;
+
+    }
+
+}
